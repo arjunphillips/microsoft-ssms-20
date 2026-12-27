@@ -62,3 +62,4 @@ Turn on the option to save queries with a timestamped filename and keep Solution
 Microsoft Ssms 20 is a product name of Microsoft Corporation. SQL Server and Azure are trademarks of Microsoft. This page is an independent write-up and is not affiliated with or endorsed by Microsoft.
 
 <!-- m:8260eb472b -->
+
